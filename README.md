@@ -1,1 +1,2 @@
-# nyl-logo-pack
+# Nyl-Logo-Pack
+## Logolarımın Kolay Kullanımı İçin Paket
